@@ -3,6 +3,6 @@ const router = express.Router();
 
 const controller = require("./controller");
 
-router.post("/", controller.send);
+router.get("/", controller.send);
 
 module.exports = router;
